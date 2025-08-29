@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 60">
+  <defs>
+    <linearGradient id="g" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0" stop-color="#ff8a1f"/>
+      <stop offset="1" stop-color="#ffd199"/>
+    </linearGradient>
+  </defs>
+  <rect width="160" height="60" rx="12" fill="url(#g)"/>
+  <g fill="#2b1a0f">
+    <text x="60" y="36" font-family="Segoe UI, Arial, sans-serif" font-size="22" font-weight="700">Latte Coffee</text>
+  </g>
+  <g transform="translate(14,10)">
+    <rect x="0" y="15" rx="6" ry="6" width="36" height="24" fill="#fff3e6" stroke="#a65300" stroke-width="2"/>
+    <path d="M36 19 h10 a8 8 0 1 1 -8 8 h-2" fill="none" stroke="#a65300" stroke-width="2"/>
+    <path d="M8 10 c0 -6 8 -6 8 0" stroke="#a65300" stroke-width="2" fill="none"/>
+    <path d="M16 8 c0 -6 8 -6 8 0" stroke="#a65300" stroke-width="2" fill="none"/>
+  </g>
+</svg>
